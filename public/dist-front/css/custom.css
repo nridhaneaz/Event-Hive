@@ -1,0 +1,102 @@
+/* Footer Styles */
+.footer-area {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 70px 0 20px;
+}
+
+.footer-item {
+    margin-bottom: 30px;
+}
+
+.footer-item h2 {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.footer-item ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-item ul li {
+    margin-bottom: 12px;
+}
+
+.footer-item ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.footer-item ul li a:hover {
+    color: #28a745;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    color: #28a745;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Newsletter Form */
+.form-subscribe .form-control {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    color: #fff;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+}
+
+.form-subscribe .btn-success {
+    width: 100%;
+    border-radius: 3px;
+}
+
+/* Sponsor Section Styles */
+.common-banner {
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    position: relative;
+}
+
+.common-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.7);
+}
+
+.common-banner .container {
+    position: relative;
+    z-index: 1;
+}
+
+.common-banner h2 {
+    color: #fff;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
